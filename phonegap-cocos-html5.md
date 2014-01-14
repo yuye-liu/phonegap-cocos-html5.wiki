@@ -1,1 +1,0 @@
-welcome to phonegap-cocos-html5 page
