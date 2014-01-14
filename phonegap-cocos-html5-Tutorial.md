@@ -1,6 +1,6 @@
 ### if you want to create a "phonegap" cocos-html5 project
 
-## you need below environment:
+you need below environment:
 
 1, 
 [nodejs version:v0.10.24](http://nodejs.org/download/)
