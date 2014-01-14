@@ -1,0 +1,1 @@
+Welcome to the phonegap-cocos-html5 wiki!
