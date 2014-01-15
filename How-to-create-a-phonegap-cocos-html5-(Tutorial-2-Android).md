@@ -1,5 +1,9 @@
 You need read Tutorial 1 at the first step
 
+[How-to-create-a-phonegap-cocos-html5-(Tutorial-1-Google-Chrom-Browser)](https://github.com/yuye-liu/phonegap-cocos-html5/wiki/How-to-create-a-phonegap-cocos-html5-(Tutorial-1-Google-Chrom-Browser))
+
+
+
 # ANDROID
 
 ### Step1:
