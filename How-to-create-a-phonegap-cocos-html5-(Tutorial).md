@@ -37,5 +37,18 @@ cd && vim .bash_profile
 >2. press "i" to add code like below:
 ```html
 export ANT_ROOT="/Users/UserName/apache-ant-1.9.3/bin"
- 10 export PATH=$PATH:$ANT_ROOT
+export PATH=$PATH:$ANT_ROOT
+```
+
+Here is a tutorial for windows
+[How to set the path and environment variables in Windows](http://www.computerhope.com/issues/ch000549.htm)
+
+
+### Step3: 
+Creating android project
+
+```shell
+phonegap create youAppName
+$ cd my-app
+$ phonegap run android
 ```
