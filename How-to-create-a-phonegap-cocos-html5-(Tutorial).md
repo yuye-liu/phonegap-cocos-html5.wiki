@@ -21,6 +21,7 @@ sudo npm install -g phonegap
 
 ### Step1:
 You shuould setup you android develop environment at first.
+
 [Tutorial for setting up android environment](http://developer.android.com/sdk/installing/index.html)
 
 ### Step2: 
@@ -42,6 +43,7 @@ export PATH=$PATH:$ANT_ROOT
 >3. press ":wq" to save your file
 
 Here is a tutorial for windows
+
 [How to set the path and environment variables in Windows](http://www.computerhope.com/issues/ch000549.htm)
 
 
@@ -80,5 +82,24 @@ in <activity </activity> like below code:
             </intent-filter>
         </activity>
 ```
+
+### Step5: 
+
+Adding cocos2d-html5 project below you project this path:
+
+```shell
+/Users/UserName/phonegap-cocos-html5/www
+```
+
+### Step6: 
+
+Modifying 6 files under "cocos2d-html5" foder
+>1. cocos2d/jsloader.js
+>2. HelloHTML5World/cocos2d.js
+>3. HelloHTML5World/index.html
+>4. HelloHTML5World/main.js
+>5. HelloHTML5World/src/myApp.js
+>6. HelloHTML5World/resource.js
+
 
 
