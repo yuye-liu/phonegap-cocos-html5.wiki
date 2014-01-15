@@ -117,20 +117,92 @@ que.push('cocos2d-html5/HelloHTML5World/main.js');
 
 ** HelloHTML5World/cocos2d.js **
 
+Changing 38-43 lines code 
+
+```javascript
+engineDir:'../cocos2d/',
+        //SingleEngineFile:'',
+        appFiles:[
+            'src/resource.js',
+            'src/myApp.js'//add your own files in order here
+        ]
+```
+
+To
+
+
+```javascript
+ engineDir:'cocos2d-html5/cocos2d/',
+ //SingleEngineFile:'',
+ appFiles:[
+           'cocos2d-html5/HelloHTML5World/src/resource.js',
+           'cocos2d-html5/HelloHTML5World/src/myApp.js'//add your own files in order here
+           ]
+ };
+```
+
 
 
 ** HelloHTML5World/index.html **
 
-
+Deleting it. 
 
 ** HelloHTML5World/main.js **
 
+Commented out code for Screen do not autoscale
+
+
+```javascript
+cc.EGLView.getInstance()._resizeWithBrowserSize(true);
+```
 
 
 ** HelloHTML5World/src/myApp.js **
 
+Method 1: 
+
+Adding right path for your image.png 
+
+i.e:
+
+"res/CloseNormal.png"
+
+To
+
+"cocos2d-html5/HelloHTML5World/res/CloseNormal.png"
+
+
+Method 2:  
+
+Changing 
+
+"res/CloseNormal.png"
+
+as your Resource definition
+
+s_CloseNormal
 
 
 ** HelloHTML5World/resource.js **
 
+Changing
 
+
+```javascript
+var s_HelloWorld = "res/HelloWorld.png";
+var s_CloseNormal = "res/CloseNormal.png";
+var s_CloseSelected = "res/CloseSelected.png";
+```
+
+```javascript
+var rootPath = "cocos2d-html5/HelloHTML5World/";
+var s_HelloWorld = rootPath+"res/HelloWorld.png";
+var s_CloseNormal = rootPath+"res/CloseNormal.png";
+var s_CloseSelected = rootPath+"res/CloseSelected.png";
+```
+
+
+
+```javascript
+
+```
