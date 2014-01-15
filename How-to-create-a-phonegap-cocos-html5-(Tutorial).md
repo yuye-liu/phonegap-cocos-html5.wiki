@@ -93,13 +93,96 @@ Adding cocos2d-html5 project below you project this path:
 
 ### Step6: 
 
-Modifying 6 files under "cocos2d-html5" foder in oder to connect phonegap project and "cocos2d-html5"
->1. cocos2d/jsloader.js
->2. HelloHTML5World/cocos2d.js
->3. HelloHTML5World/index.html
->4. HelloHTML5World/main.js
->5. HelloHTML5World/resource.js
->6. HelloHTML5World/src/myApp.js
+Modifying 7 files under "phonegap-cocos-html5Test/www/" in oder to connect phonegap project and "cocos2d-html5"
+>1. index.html
+>2. cocos2d-html5/cocos2d/jsloader.js
+>3. cocos2d-html5/HelloHTML5World/cocos2d.js
+>4. cocos2d-html5/HelloHTML5World/index.html
+>5. cocos2d-html5/HelloHTML5World/main.js
+>6. cocos2d-html5/HelloHTML5World/resource.js
+>7. cocos2d-html5/HelloHTML5World/src/myApp.js
+
+** index.html **
+
+```javascript
+<!DOCTYPE html>
+<!--
+    Licensed to the Apache Software Foundation (ASF) under one
+    or more contributor license agreements.  See the NOTICE file
+    distributed with this work for additional information
+    regarding copyright ownership.  The ASF licenses this file
+    to you under the Apache License, Version 2.0 (the
+    "License"); you may not use this file except in compliance
+    with the License.  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing,
+    software distributed under the License is distributed on an
+    "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+     KIND, either express or implied.  See the License for the
+    specific language governing permissions and limitations
+    under the License.
+-->
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="format-detection" content="telephone=no" />
+        <!-- WARNING: for iOS 7, remove the width=device-width and height=device-height attributes. See https://issues.apache.org/jira/browse/CB-4323 -->
+        <meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height, target-densitydpi=device-dpi" />
+        <link rel="stylesheet" type="text/css" href="css/index.css" />
+        <title>Hello World</title>
+    </head>
+    <body>
+        <div class="app">
+            <h1>PhoneGap</h1>
+            <div id="deviceready" class="blink">
+                <p class="event listening">Connecting to Device</p>
+                <p class="event received">Device is Ready</p>
+            </div>
+        </div>
+        <script type="text/javascript" src="phonegap.js"></script>
+        <script type="text/javascript" src="js/index.js"></script>
+        <script type="text/javascript">
+            app.initialize();
+        </script>
+    </body>
+</html>
+
+```
+
+```javascript
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Cocos2d-html5 Hello World test</title>
+    <link rel="icon" type="image/GIF" href="res/favicon.ico"/>
+    <meta name="viewport" content="target-densitydpi=device-dpi,user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="full-screen" content="yes"/>
+    <meta name="screen-orientation" content="portrait"/>
+    <meta name="x5-fullscreen" content="true"/>
+    <meta name="360-fullscreen" content="true"/>
+    <style>
+        body, canvas, div {
+            -moz-user-select: none;
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            -khtml-user-select: none;
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+        }
+    </style>
+</head>
+<body id="tbody" style="padding:0; margin: 0; background: #000;">
+<canvas id="gameCanvas" width="800" height="450"></canvas>
+<div id="testabc" style="position: absolute;top: 100px;left: 200px;">
+</div>
+<script type="text/javascript" src="phonegap.js"></script>
+<script type="text/javascript" src="cocos2d-html5/HelloHTML5World/cocos2d.js"></script>
+</body>
+</html>
+```
 
 ** cocos2d/jsloader.js **
 
