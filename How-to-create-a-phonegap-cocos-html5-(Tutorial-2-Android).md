@@ -66,6 +66,6 @@ in <activity </activity> like below code:
 **Creating android project**
 
 ```shell
-$ cd my-app
-$ phonegap run android
+$ cd ProjectName
+$ phonegap run ios
 ```
