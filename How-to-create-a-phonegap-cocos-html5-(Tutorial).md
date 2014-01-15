@@ -1,15 +1,15 @@
 Creating a "phonegap" cocosHtml5 project you need below environment:
 
-1, Download:
+>1. Download:
 
 [cocos2d-html5 ](projecthttps://github.com/cocos2d/cocos2d-html5)
 
 
-2, Download:
+>2. Download:
 
 [nodejs version:v0.10.24](http://nodejs.org/download/)
 
-3, Phonegap:
+>3. Phonegap:
 
 You should install nodejs and use command line to install it.
 
@@ -34,11 +34,12 @@ i.e MacOS
 ```shell
 cd && vim .bash_profile
 ```
->2. press "i" to add code like below:
+>2. press "i" to insert code like below:
 ```html
 export ANT_ROOT="/Users/UserName/apache-ant-1.9.3/bin"
 export PATH=$PATH:$ANT_ROOT
 ```
+>3. press ":wq" to save your file
 
 Here is a tutorial for windows
 [How to set the path and environment variables in Windows](http://www.computerhope.com/issues/ch000549.htm)
@@ -51,4 +52,14 @@ Creating android project
 phonegap create youAppName
 $ cd my-app
 $ phonegap run android
+```
+
+### Step4: 
+
+Seting orientation 
+
+You can go to you open "AndroidManifest.xml" under this path
+
+```shell
+cd phonegap-cocos-html5/platforms/android
 ```
