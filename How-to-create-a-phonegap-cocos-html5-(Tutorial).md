@@ -1,4 +1,4 @@
-### if you want to create a "phonegap" cocos-html5 project you need below environment:
+Creating a "phonegap" cocos-html5 project you need below environment:
 
 1, Download:
 
@@ -11,7 +11,11 @@
 
 3, Phonegap:
 
-### You should install nodejs and use command line to install phonegap by npm.
+You should install nodejs 
+
+and
+
+use command line to install phonegap by npm.
 
 ```shell
 sudo npm install -g phonegap
