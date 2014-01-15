@@ -1,4 +1,4 @@
-Creating a "phonegap" cocos-html5 project you need below environment:
+Creating a "phonegap" cocosHtml5 project you need below environment:
 
 1, Download:
 
@@ -28,3 +28,14 @@ You need Download "ANT" for android compiling  and setup "ANT" as a system envir
 
 [Downloding ANT](http://ant.apache.org/bindownload.cgi)
 
+i.e MacOS
+
+>1. open config file 
+```shell
+cd && vim .bash_profile
+```
+>2. press "i" to add code like below:
+```html
+export ANT_ROOT="/Users/UserName/apache-ant-1.9.3/bin"
+ 10 export PATH=$PATH:$ANT_ROOT
+```
