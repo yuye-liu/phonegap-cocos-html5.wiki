@@ -58,8 +58,26 @@ $ phonegap run android
 
 Seting orientation 
 
-You can go to you open "AndroidManifest.xml" under this path
+You can go to you open "AndroidManifest.xml" under this path(it depends on the position of your project)
 
 ```shell
-cd phonegap-cocos-html5/platforms/android
+cd /Users/UserName/phonegap-cocos-html5/platforms/android
 ```
+
+Inserting code 
+
+```shell
+android:screenOrientation="landscape"
+```
+
+in <activity </activity> like below code:
+
+```shell
+<activity android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale" android:label="@string/app_name" android:name="HelloWorld" android:screenOrientation="landscape" android:theme="@android:style/Theme.Black.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+```
+
