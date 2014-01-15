@@ -104,6 +104,8 @@ Modifying 7 files under "phonegap-cocos-html5Test/www/" in oder to connect phone
 
 ** index.html **
 
+Changing code 
+
 ```javascript
 <!DOCTYPE html>
 <html>
@@ -132,6 +134,8 @@ Modifying 7 files under "phonegap-cocos-html5Test/www/" in oder to connect phone
 </html>
 
 ```
+
+To:
 
 ```javascript
 <!DOCTYPE html>
