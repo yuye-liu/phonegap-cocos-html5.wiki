@@ -93,7 +93,7 @@ Adding cocos2d-html5 project below you project this path:
 
 ### Step6: 
 
-Modifying 6 files under "cocos2d-html5" foder
+Modifying 6 files under "cocos2d-html5" foder in oder to connect phonegap project and "cocos2d-html5"
 >1. cocos2d/jsloader.js
 >2. HelloHTML5World/cocos2d.js
 >3. HelloHTML5World/index.html
@@ -101,5 +101,36 @@ Modifying 6 files under "cocos2d-html5" foder
 >5. HelloHTML5World/src/myApp.js
 >6. HelloHTML5World/resource.js
 
+** cocos2d/jsloader.js **
+
+Modifying
+
+```javascript
+que.push('main.js');
+```
+
+To
+
+```javascript
+que.push('cocos2d-html5/HelloHTML5World/main.js');
+```
+
+** HelloHTML5World/cocos2d.js **
+
+
+
+** HelloHTML5World/index.html **
+
+
+
+** HelloHTML5World/main.js **
+
+
+
+** HelloHTML5World/src/myApp.js **
+
+
+
+** HelloHTML5World/resource.js **
 
 
