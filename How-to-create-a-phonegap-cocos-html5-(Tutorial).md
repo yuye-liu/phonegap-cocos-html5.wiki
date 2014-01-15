@@ -13,7 +13,7 @@
 
 ### You should install nodejs and use command line to install phonegap by npm.
 
-'''shell
+'''ruby
 sudo npm install -g phonegap
 '''
 
