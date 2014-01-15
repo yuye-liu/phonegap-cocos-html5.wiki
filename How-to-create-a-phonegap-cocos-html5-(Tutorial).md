@@ -46,7 +46,7 @@ Here is a tutorial for windows
 
 
 ### Step3: 
-Creating android project
+**Creating android project**
 
 ```shell
 phonegap create youAppName
@@ -56,7 +56,7 @@ $ phonegap run android
 
 ### Step4: 
 
-Seting orientation 
+**Seting orientation **
 
 You can go to you open "AndroidManifest.xml" under this path(it depends on the position of your project)
 
@@ -64,7 +64,7 @@ You can go to you open "AndroidManifest.xml" under this path(it depends on the p
 cd /Users/UserName/phonegap-cocos-html5/platforms/android
 ```
 
-Inserting code 
+Inserting code
 
 ```shell
 android:screenOrientation="landscape"
@@ -81,8 +81,4 @@ in <activity </activity> like below code:
         </activity>
 ```
 
-**asd**
 
-asda_asda_
-
-asda`asdasd`
