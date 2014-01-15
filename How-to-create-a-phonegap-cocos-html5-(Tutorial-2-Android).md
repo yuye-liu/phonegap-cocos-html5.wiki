@@ -34,15 +34,8 @@ Here is a tutorial for windows
 [How to set the path and environment variables in Windows](http://www.computerhope.com/issues/ch000549.htm)
 
 
+
 ### Step3: 
-**Creating android project**
-
-```shell
-$ cd my-app
-$ phonegap run android
-```
-
-### Step4: 
 
 **Seting orientation**
 
@@ -67,4 +60,12 @@ in <activity </activity> like below code:
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+```
+
+### Step4: 
+**Creating android project**
+
+```shell
+$ cd my-app
+$ phonegap run android
 ```
