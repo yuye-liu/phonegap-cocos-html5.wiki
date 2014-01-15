@@ -145,11 +145,11 @@ To
 
 ** HelloHTML5World/index.html **
 
-Deleting it. 
+Deleting this file. 
 
 ** HelloHTML5World/main.js **
 
-Commented out code for Screen do not autoscale
+Commented out below code in order to stoping screen to change scale
 
 
 ```javascript
@@ -165,23 +165,29 @@ Adding right path for your image.png
 
 i.e:
 
+```javascript
 "res/CloseNormal.png"
+```
 
 To
 
+```javascript
 "cocos2d-html5/HelloHTML5World/res/CloseNormal.png"
-
+```
 
 Method 2:  
 
 Changing 
 
+```javascript
 "res/CloseNormal.png"
+```
 
 as your Resource definition
 
+```javascript
 s_CloseNormal
-
+```
 
 ** HelloHTML5World/resource.js **
 
