@@ -102,7 +102,7 @@ Modifying 7 files under "phonegap-cocos-html5Test/www/" in oder to connect phone
 >6. cocos2d-html5/HelloHTML5World/resource.js
 >7. cocos2d-html5/HelloHTML5World/src/myApp.js
 
-** index.html **
+**index.html **
 
 Changing code 
 
@@ -170,7 +170,7 @@ To:
 </html>
 ```
 
-** cocos2d/jsloader.js **
+**cocos2d/jsloader.js **
 
 Modifying
 
@@ -184,7 +184,7 @@ To
 que.push('cocos2d-html5/HelloHTML5World/main.js');
 ```
 
-** HelloHTML5World/cocos2d.js **
+**HelloHTML5World/cocos2d.js **
 
 Changing 38-43 lines code 
 
@@ -212,11 +212,11 @@ To
 
 
 
-** HelloHTML5World/index.html **
+**HelloHTML5World/index.html **
 
 Deleting this file. 
 
-** HelloHTML5World/main.js **
+**HelloHTML5World/main.js **
 
 Commented out below code in order to stoping screen to change scale
 
@@ -244,11 +244,11 @@ var s_CloseSelected = rootPath+"res/CloseSelected.png";
 ```
 
 
-** HelloHTML5World/src/myApp.js **
+**HelloHTML5World/src/myApp.js **
 
 Changing line 48-49
 
-** Part1 **
+**Part1 **
 
 ```javascript
 "res/CloseNormal.png",
@@ -262,7 +262,7 @@ s_CloseNormal,
 s_CloseSelected,
 ```javascript
 
-** Part2 **
+**Part2 **
 
 Changing  line 74
 
