@@ -11,7 +11,7 @@
 
 3, Phonegap:
 
-# You should install nodejs and use command line to install phonegap by npm.
+### You should install nodejs and use command line to install phonegap by npm.
 
 sudo npm install -g phonegap
 
