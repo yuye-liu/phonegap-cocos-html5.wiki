@@ -143,7 +143,6 @@ To
            'cocos2d-html5/HelloHTML5World/src/resource.js',
            'cocos2d-html5/HelloHTML5World/src/myApp.js'//add your own files in order here
            ]
- };
 ```
 
 
