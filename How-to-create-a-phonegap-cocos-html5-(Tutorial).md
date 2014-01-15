@@ -21,13 +21,21 @@ sudo npm install -g phonegap
 
 ### Step1: 
 
+**Creating a project**
+
+```shell
+$ phonegap create youAppName
+```
+
+### Step2:
+ 
 Adding cocos2d-html5 project below you project this path:
 
 ```shell
 /Users/UserName/phonegap-cocos-html5/www
 ```
 
-### Step2: 
+### Step3: 
 
 Modifying 7 files under "phonegap-cocos-html5Test/www/" in oder to connect phonegap project and "cocos2d-html5"
 >1. index.html
@@ -250,7 +258,6 @@ Here is a tutorial for windows
 **Creating android project**
 
 ```shell
-phonegap create youAppName
 $ cd my-app
 $ phonegap run android
 ```
