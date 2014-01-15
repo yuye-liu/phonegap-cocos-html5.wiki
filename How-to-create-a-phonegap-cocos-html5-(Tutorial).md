@@ -98,8 +98,8 @@ Modifying 6 files under "cocos2d-html5" foder in oder to connect phonegap projec
 >2. HelloHTML5World/cocos2d.js
 >3. HelloHTML5World/index.html
 >4. HelloHTML5World/main.js
->5. HelloHTML5World/src/myApp.js
->6. HelloHTML5World/resource.js
+>5. HelloHTML5World/resource.js
+>6. HelloHTML5World/src/myApp.js
 
 ** cocos2d/jsloader.js **
 
@@ -156,39 +156,6 @@ Commented out below code in order to stoping screen to change scale
 cc.EGLView.getInstance()._resizeWithBrowserSize(true);
 ```
 
-
-** HelloHTML5World/src/myApp.js **
-
-Method 1: 
-
-Adding right path for your image.png 
-
-i.e:
-
-```javascript
-"res/CloseNormal.png"
-```
-
-To
-
-```javascript
-"cocos2d-html5/HelloHTML5World/res/CloseNormal.png"
-```
-
-Method 2:  
-
-Changing 
-
-```javascript
-"res/CloseNormal.png"
-```
-
-as your Resource definition
-
-```javascript
-s_CloseNormal
-```
-
 ** HelloHTML5World/resource.js **
 
 Changing
@@ -207,6 +174,38 @@ var s_CloseNormal = rootPath+"res/CloseNormal.png";
 var s_CloseSelected = rootPath+"res/CloseSelected.png";
 ```
 
+
+** HelloHTML5World/src/myApp.js **
+
+Changing line 48-49
+
+** Part1 **
+
+```javascript
+"res/CloseNormal.png",
+"res/CloseSelected.png",
+```
+
+To
+
+```javascript
+s_CloseNormal,
+s_CloseSelected,
+```javascript
+
+** Part2 **
+
+Changing  line 74
+
+```javascript
+this.sprite = cc.Sprite.create("res/HelloWorld.png");
+```javascript
+
+To:
+
+```javascript
+this.sprite = cc.Sprite.create(s_HelloWorld);
+```javascript
 
 
 ```javascript
