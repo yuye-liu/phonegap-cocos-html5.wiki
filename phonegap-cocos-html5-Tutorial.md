@@ -2,11 +2,11 @@
 
 you need below environment:
 
-1, 
+1, download:
 [nodejs version:v0.10.24](http://nodejs.org/download/)
 
 
-2,
+2,download:
 [cocos2d-html5 ](projecthttps://github.com/cocos2d/cocos2d-html5)
 
 
