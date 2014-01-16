@@ -49,7 +49,7 @@ function () {
             },this);
 ```
 
-finally like this 
+finally like below 
 
 ```javascript
 function () {
@@ -60,4 +60,66 @@ function () {
 ```
 
 
+Now, you can run you project and press the button in the screen you will see the "textArea" and "Button"
 
+If you want to delete the html5's wight you can use the code like this way
+
+```javascript
+var obj = document.getElementById("testabc");
+                obj.innerHTML = '';
+```
+
+### Step3
+
+**Getting textArea' input in cocos and show in LabelTTF**
+
+
+We need modify the file 
+
+> /Users/UserName/phonegap-cocos-html5Test/www/cocos2d-html5/HelloHTML5World/src/myApp.js
+
+We had been added a Method for html'button for click Callback 
+
+```javascript
+<input type="button" value="click" id="bt111" onclick="myConfirm()"/>
+```
+
+Last we need to receive this callback with "myConfirm()" function
+
+you can add the code to the bottom 
+
+```javascript
+function myConfirm()
+{
+    var obj = document.getElementById("test111");
+    //debugger;
+    console.log(obj.value);
+    layer.helloLabel.setString(obj.value);
+}
+```
+
+
+and modify the
+
+```javascript
+var layer= new Helloworld();
+```
+
+to a static variable
+
+you can change the code like
+
+```javascript
+var layer;
+var HelloWorldScene = cc.Scene.extend({
+    onEnter:function () {
+        this._super();
+        layer = new Helloworld();
+        layer.init();
+        this.addChild(layer);
+    }
+});
+```
+
+
+Now you can see you input result show in LabelTTF
