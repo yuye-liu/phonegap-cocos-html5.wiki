@@ -67,5 +67,5 @@ in <activity </activity> like below code:
 
 ```shell
 $ cd ProjectName
-$ phonegap run ios
+$ phonegap run android
 ```
